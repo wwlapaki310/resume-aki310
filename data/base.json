@@ -16,14 +16,20 @@
       "Experienced in designing and deploying production-grade ML solutions, including LLM-assisted system automation, in edge–cloud environments.",
       "Strong background in system architecture, multi-camera distributed systems, and enterprise technical collaboration in Japanese and English."
     ],
-    "google": "Solution-oriented AI Engineer with **7+ years of ML/AI experience** and proven expertise as a Forward-Deployed Engineer at Sony Semiconductor Solutions. Specialized in **edge-cloud AI system integration**, enabling customers to design, deploy, and operate intelligent vision systems. Successfully led international partnerships (Raspberry Pi Foundation, Lund AB) and delivered end-to-end AI solutions from requirements gathering to production deployment."
+    "google": "Solution-oriented AI Engineer with **7+ years of ML/AI experience** and proven expertise as a Forward-Deployed Engineer at Sony Semiconductor Solutions. Specialized in **edge-cloud AI system integration**, enabling customers to design, deploy, and operate intelligent vision systems. Successfully led international partnerships (Raspberry Pi Foundation, Lund AB) and delivered end-to-end AI solutions from requirements gathering to production deployment.",
+    "iter": [
+      "AI Solutions Engineer/Architect with **7+ years of ML/AI experience**, specializing in production-grade Generative AI and ML systems across edge–cloud and enterprise environments.",
+      "Establishes **AI-assisted development and delivery processes**: CI/CD pipelines enforcing secret scanning, SBOM, static analysis, and vulnerability scanning, alongside team-wide Claude Code / GitHub Copilot tooling (custom agents, skills, repository instructions).",
+      "Multi-cloud MLOps practitioner (Azure, AWS, GCP certified) who has led cross-functional teams of 5–6 engineers from architecture through production deployment."
+    ]
   },
   "skills": [
-    { "name": "Languages",              "keywords": ["Python", "C/C++", "TypeScript", "JavaScript", "Bash"] },
-    { "name": "ML / AI",                "keywords": ["PyTorch", "TensorFlow", "OpenCV", "MediaPipe", "Computer Vision", "3D sensing"] },
-    { "name": "Cloud & Infrastructure", "keywords": ["Azure", "AWS", "GCP", "Docker", "CI/CD", "MLOps pipelines"] },
-    { "name": "Specialization",         "keywords": ["Edge-Cloud hybrid systems", "Distributed architecture", "Data structures & algorithms"] },
-    { "name": "Soft Skills",            "keywords": ["Solution Scoping & Feasibility Analysis", "On-site Technical Diagnostic & Requirement Engineering", "Hardware-Software Integration Strategy", "Technical event operations"] }
+    { "name": "Languages",                  "keywords": ["Python", "C/C++", "TypeScript", "JavaScript", "Bash"] },
+    { "name": "ML / AI",                    "keywords": ["PyTorch", "TensorFlow", "OpenCV", "MediaPipe", "Computer Vision", "3D sensing"] },
+    { "name": "Generative AI Engineering",  "keywords": ["MCP (Model Context Protocol)", "Claude Code / GitHub Copilot (Agents, Skills, Custom Instructions)", "Spec-driven development", "Harness engineering (token optimization, skill/doc maintenance)"] },
+    { "name": "Cloud, MLOps & DevSecOps",   "keywords": ["Azure", "AWS", "GCP", "Docker", "CI/CD (self-hosted runners)", "Secret scanning / SBOM / SAST / Trivy", "MLOps pipelines"] },
+    { "name": "Specialization",             "keywords": ["Edge-Cloud hybrid systems", "Distributed architecture", "Data structures & algorithms"] },
+    { "name": "Soft Skills",                "keywords": ["Solution Scoping & Feasibility Analysis", "On-site Technical Diagnostic & Requirement Engineering", "Hardware-Software Integration Strategy", "Technical event operations"] }
   ],
   "work": [
     {
@@ -55,6 +61,13 @@
           "highlights": [
             { "text": "Led development of internal **generative AI MCP server**, building prototypes, demos, and a 5-engineer team to release production-ready OSS code.", "tags": ["genai", "oss", "team-lead"] },
             { "text": "**Reduced API migration workload by 80%** (V1→V2) using LLM-assisted automation scripts.", "tags": ["genai", "automation"] }
+          ]
+        },
+        {
+          "name": "AI-Assisted Development & Security Engineering",
+          "highlights": [
+            { "text": "Currently developing production AI camera software for factory automation, driving **AI-assisted development practices** with Claude Code and GitHub Copilot through harness engineering — spec-driven development, reusable custom agents/skills, repository-wide instructions, and token-optimization tooling — adopted team-wide.", "tags": ["genai", "ai-assisted-dev", "team-lead"] },
+            { "text": "Built a **DevSecOps CI/CD pipeline** (secret scanning, SBOM generation, static analysis, Trivy vulnerability scanning, ctest/build automation) on **self-hosted GitHub Actions runners** for production AI camera software.", "tags": ["security", "automation", "cloud"] }
           ]
         }
       ]
@@ -109,6 +122,7 @@
     { "name": "Registered Information Security Specialist",     "level": "secondary" }
   ],
   "awards": [
+    { "title": "Liquid AI Hackathon", "date": "2026", "summary": "Fine-tuned LFM2-350M-PII-Extract-JP for local PII detection (OpenPII 1.5M + NER Wikipedia + self-built dataset); built PromptGate, a local pre-flight prompt inspector for cloud-LLM data-leak prevention. Raised detection accuracy from single digits to ~80%." },
     { "title": "SecHack365", "date": "2019", "summary": "NICT-sponsored 1-year security hackathon program. Built Fasttext AI to visualize emotional transitions from Twitter posts. Selected for SXSW (Austin) and won an award at the on-site hackathon." },
     { "title": "Grand Prize, BIOMD 2015", "summary": "International biomolecular design competition, Harvard University" },
     { "title": "Third Prize, iCAN'14",    "summary": "Global embedded systems competition – Developed earthquake-responsive bookshelf divider system" },

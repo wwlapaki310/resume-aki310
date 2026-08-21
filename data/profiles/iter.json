@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "AI Engineer / IT Solutions Officer – ITER Organization",
+    "density": "compact",
+    "summary_key": "iter",
+    "sections_left":  ["summary", "skills", "work"],
+    "sections_right": ["education", "certificates", "awards", "leadership"],
+    "highlight_tags": ["genai", "ai-assisted-dev", "security", "fine-tuning", "automation", "cloud", "team-lead", "enterprise", "oss", "distributed", "ml"]
+  },
+  "basics": {
+    "label": "AI Engineer | Generative AI & MLOps Solutions Architect"
+  },
+  "certificates": [
+    { "name": "Google Certified Professional - Cloud Architect", "level": "primary" },
+    { "name": "AWS Solutions Architect - Associate",              "level": "primary" },
+    { "name": "Azure AI Engineer Associate",                      "level": "primary" },
+    { "name": "TensorFlow Developer Certificate",                 "level": "secondary" },
+    { "name": "Registered Information Security Specialist",       "level": "secondary" }
+  ]
+}
