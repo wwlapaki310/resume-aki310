@@ -20,13 +20,13 @@
     "iter": [
       "AI Solutions Engineer/Architect with **7+ years of ML/AI experience**, specializing in production-grade Generative AI and ML systems across edge–cloud and enterprise environments.",
       "Establishes **AI-assisted development and delivery processes**: CI/CD pipelines enforcing secret scanning, SBOM, static analysis, and vulnerability scanning, alongside team-wide Claude Code / GitHub Copilot tooling (custom agents, skills, repository instructions).",
-      "Hands-on **foundation model fine-tuning** and multi-cloud MLOps (Azure, AWS, GCP certified); led cross-functional teams of 5–6 engineers from architecture through production deployment."
+      "Multi-cloud MLOps practitioner (Azure, AWS, GCP certified) who has led cross-functional teams of 5–6 engineers from architecture through production deployment."
     ]
   },
   "skills": [
     { "name": "Languages",                  "keywords": ["Python", "C/C++", "TypeScript", "JavaScript", "Bash"] },
-    { "name": "ML / AI",                    "keywords": ["PyTorch", "TensorFlow", "OpenCV", "MediaPipe", "Computer Vision", "3D sensing", "Foundation Model Fine-Tuning"] },
-    { "name": "Generative AI Engineering",  "keywords": ["MCP (Model Context Protocol)", "Claude Code / GitHub Copilot (Agents, Skills, Custom Instructions)", "LLM-assisted automation", "Context compression (Headroom)"] },
+    { "name": "ML / AI",                    "keywords": ["PyTorch", "TensorFlow", "OpenCV", "MediaPipe", "Computer Vision", "3D sensing"] },
+    { "name": "Generative AI Engineering",  "keywords": ["MCP (Model Context Protocol)", "Claude Code / GitHub Copilot (Agents, Skills, Custom Instructions)", "Spec-driven development", "Harness engineering (token optimization, skill/doc maintenance)"] },
     { "name": "Cloud, MLOps & DevSecOps",   "keywords": ["Azure", "AWS", "GCP", "Docker", "CI/CD (self-hosted runners)", "Secret scanning / SBOM / SAST / Trivy", "MLOps pipelines"] },
     { "name": "Specialization",             "keywords": ["Edge-Cloud hybrid systems", "Distributed architecture", "Data structures & algorithms"] },
     { "name": "Soft Skills",                "keywords": ["Solution Scoping & Feasibility Analysis", "On-site Technical Diagnostic & Requirement Engineering", "Hardware-Software Integration Strategy", "Technical event operations"] }
@@ -66,9 +66,8 @@
         {
           "name": "AI-Assisted Development & Security Engineering",
           "highlights": [
-            { "text": "Currently developing production AI camera software for factory automation, driving **AI-assisted development practices** with Claude Code and GitHub Copilot — building reusable custom agents, skills, and repository-wide instructions adopted team-wide.", "tags": ["genai", "ai-assisted-dev", "team-lead"] },
-            { "text": "Built a **DevSecOps CI/CD pipeline** (secret scanning, SBOM generation, static analysis, Trivy vulnerability scanning, ctest/build automation) on **self-hosted GitHub Actions runners**, and introduced a **context-compression layer (Headroom)** cutting LLM token usage by up to 90%+ to control cost and latency.", "tags": ["security", "automation", "cloud"] },
-            { "text": "Fine-tuned **LFM2-350M-PII-Extract-JP** on a merged OpenPII 1.5M + NER Wikipedia + self-built dataset, raising local PII-detection accuracy from single digits to **~80%**; built **PromptGate**, a local pre-flight prompt inspector preventing sensitive-data leakage to cloud LLMs (Liquid AI Hackathon).", "tags": ["fine-tuning", "genai", "security"] }
+            { "text": "Currently developing production AI camera software for factory automation, driving **AI-assisted development practices** with Claude Code and GitHub Copilot through harness engineering — spec-driven development, reusable custom agents/skills, repository-wide instructions, and token-optimization tooling — adopted team-wide.", "tags": ["genai", "ai-assisted-dev", "team-lead"] },
+            { "text": "Built a **DevSecOps CI/CD pipeline** (secret scanning, SBOM generation, static analysis, Trivy vulnerability scanning, ctest/build automation) on **self-hosted GitHub Actions runners** for production AI camera software.", "tags": ["security", "automation", "cloud"] }
           ]
         }
       ]
