@@ -12,7 +12,7 @@
   "summaries": {
     "google_fullstack": [
       "Software engineer with **7+ years** of experience (C++, Python, TypeScript), building camera systems that sense the real world, from embedded devices and backend APIs to web UIs and cloud.",
-      "Full stack since 2023 (Next.js, FastAPI, PostgreSQL); in 2026, an **OpenAPI-driven C++ HTTP API** and web UI for production AI camera software, plus the team's CI/CD and AI-assisted workflow."
+      "**Full stack since 2023** (Next.js, FastAPI, PostgreSQL); in 2026, an **OpenAPI-driven C++ HTTP API** and web UI for production AI camera software, plus the team's CI/CD and AI-assisted workflow."
     ]
   },
   "skills": [
@@ -34,10 +34,10 @@
         {
           "name": "Full Stack: Production AI Camera Software for Factory Automation",
           "highlights": [
-            { "text": "Shipped the first product release on schedule as a core developer of the HTTP API, GigE Vision camera control, and CI/CD; promoted to senior level in Jul 2026." },
-            { "text": "Built the **C++ (Crow) HTTP API** from an OpenAPI spec, generating endpoint scaffolds and **200+ parameter definitions**, checked weekly in CI; added auth/sessions and WebSocket preview." },
-            { "text": "Built the team's CI/CD from scratch **~4 months ahead of plan**; as the suite scaled to **713 tests**, held per-PR CI at ~10 min (~60% less time per test via ccache and parallel runs)." },
-            { "text": "Designed the team's AI-assisted dev process (Claude Code, Spec Kit for **80 work items**, 5 Agent Skills); with it and CI in place, median PR open-to-merge time went **11.2 h → 1.8 h** (May–Oct)." }
+            { "text": "**Shipped the first product release on schedule** as a core developer of the HTTP API, GigE Vision camera control, and CI/CD; promoted to senior level in Jul 2026." },
+            { "text": "Built the **C++ (Crow) HTTP API from an OpenAPI spec**, generating endpoint scaffolds and 200+ parameter definitions, checked weekly in CI; added auth/sessions and WebSocket preview." },
+            { "text": "Built the team's CI/CD from scratch **~4 months ahead of plan**; as the suite scaled to 713 tests, **held per-PR CI at ~10 min** (~60% less time per test via ccache and parallel runs)." },
+            { "text": "Designed the team's AI-assisted dev process (Claude Code, Spec Kit for 80 work items, 5 Agent Skills); with it and CI in place, median PR open-to-merge time went **11.2 h → 1.8 h** (May–Oct)." }
           ]
         }
       ]
@@ -52,9 +52,9 @@
         {
           "name": "Edge AI Sample Applications",
           "highlights": [
-            { "text": "Led a **6-engineer team** to develop **9 enterprise-grade Edge AI sample apps** (Next.js, FastAPI, PostgreSQL; accessible UI), adopted in exhibitions, national demos, and enterprise briefings." },
+            { "text": "Led a **6-engineer team** to develop 9 enterprise-grade Edge AI sample apps (**Next.js, FastAPI, PostgreSQL**; accessible UI), adopted in exhibitions, national demos, and enterprise briefings." },
             { "text": "Released cross-border OSS project **(Raspberry AI Camera)** in collaboration with Lund (Sweden) and Raspberry Pi Foundation." },
-            { "text": "Improved enterprise system integration reliability via REST API-based edge-cloud sample apps with Midokura (Spain)." }
+            { "text": "Improved enterprise system integration reliability via **REST API-based edge-cloud sample apps** with Midokura (Spain)." }
           ]
         },
         {
@@ -63,7 +63,7 @@
             { "text": "Led software implementation of distributed AI systems, coordinating **5 engineers and 5 cross-functional members** from architecture decisions to client-facing delivery." },
             { "text": "Deployed **multi-camera edge–cloud AI systems (10+ cameras per site)** adapting to bandwidth, device compute limits, and environmental constraints." },
             { "text": "Delivered AI solutions: vehicle license plate recognition, digital signage impact measurement, shelf vacancy detection, and in-store traffic heatmap visualization." },
-            { "text": "Enabled enterprise AI engagements across **8+ major clients** (logistics, retail, mobility)." }
+            { "text": "Enabled enterprise AI engagements across 8+ major clients (logistics, retail, mobility)." }
           ]
         },
         {
@@ -82,8 +82,8 @@
       "startDate": "2020-01",
       "endDate": "2022-12",
       "highlights": [
-        { "text": "Developed SDK and first-generation Edge AI demos for Sony's IMX500, supporting enterprise evaluation and adoption." },
-        { "text": "Served as technical lead for **2 exhibition implementations**, overseeing system deployment, live operation, and on-site client briefings." },
+        { "text": "**Developed SDK** and first-generation Edge AI demos for Sony's IMX500, supporting enterprise evaluation and adoption." },
+        { "text": "Served as technical lead for 2 exhibition implementations, overseeing system deployment, live operation, and on-site client briefings." },
         { "text": "Designed and operated full-stack on-premise camera systems (circuit reviews, SoC research, hardware validation), enabling real-world deployment planning." }
       ]
     },
@@ -94,11 +94,12 @@
       "startDate": "2019-04",
       "endDate": "2019-12",
       "highlights": [
-        { "text": "**Pioneered internal ToF ML use case**, independently building **46-class sign language recognition system (98% accuracy, 15 FPS)**; designed depth + facial landmark fusion pipeline from data collection to deployment." },
-        { "text": "**Led ML development** for ToF + RGB 3D pose estimation system showcased at CES." }
+        { "text": "Pioneered internal ToF ML use case, independently building **46-class sign language recognition system (98% accuracy, 15 FPS)**; designed depth + facial landmark fusion pipeline from data collection to deployment." },
+        { "text": "Led ML development for ToF + RGB 3D pose estimation system showcased at CES." }
       ]
     }
   ],
+  "certificates": [{"name": "Google Certified Professional - Cloud Architect", "level": "primary"}, {"name": "TensorFlow Developer Certificate", "level": "secondary"}, {"name": "AWS Solutions Architect - Associate", "level": "secondary"}, {"name": "Azure AI Engineer Associate", "level": "secondary"}, {"name": "Registered Information Security Specialist", "level": "secondary"}],
   "awards": [{"title": "Liquid AI Hackathon", "date": "2026", "summary": "Fine-tuned a small on-device model to catch personal data in prompts sent to cloud LLMs."}, {"title": "Excellence Award, SPAJAM", "date": "2024", "summary": "Smartphone app hackathon; preliminary-round award, advanced to the national final. Built a React Native (TypeScript) app in a team of 3."}, {"title": "SecHack365", "date": "2019", "summary": "NICT-sponsored 1-year security hackathon program. Built Fasttext AI to visualize emotional transitions from Twitter posts. Selected for SXSW (Austin) and won an award at the on-site hackathon."}, {"title": "Grand Prize, BIOMD 2015", "summary": "International biomolecular design competition, Harvard University"}, {"title": "Third Prize, iCAN'14", "summary": "Global embedded systems competition – Developed earthquake-responsive bookshelf divider system"}, {"title": "Published Papers", "summary": "Froemel, J., Akita, S., et al. (2020). Micromachines (MDPI). Uchida, T., Akita, S., et al. (2017). Small (Wiley)"}],
   "leadership": [
     {"title": "Apache NuttX Contributor (2026)", "summary": "Got DOOM running at ~20 fps on Sony SPRESENSE at the Community Over Code hackathon (merged upstream). Ported WireGuard as a kernel driver (ESP32-S3, SPRESENSE), fixing a ChaCha20-Poly1305 nonce bug (RFC 8439)."},
