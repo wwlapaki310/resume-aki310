@@ -103,7 +103,7 @@
   "leadership": [
     {"title": "Apache NuttX Contributor (2026)", "summary": "Got DOOM running at ~20 fps on Sony SPRESENSE at the Community Over Code hackathon (merged upstream). Ported WireGuard as a kernel driver (ESP32-S3, SPRESENSE), fixing a ChaCha20-Poly1305 nonce bug (RFC 8439)."},
     {"title": "Speaker, Community Over Code 2026 (ASF)", "summary": "Talk in Glasgow, \"WireGuard for Apache NuttX\": secure remote access for microcontrollers. Attended on an ASF travel grant; wrote a how-to for future applicants."},
-    {"title": "Author, GSoC 2026 OSS Guide", "summary": "Free Japanese guide to all 184 open-source organizations in GSoC 2026; 80+ downloads at a tech book fair."},
+    {"title": "Self-Published Tech Book (2026)", "summary": "Japanese overview of all 184 open-source organizations in GSoC 2026, released free at an indie tech book fair (80+ downloads)."},
     {"title": "Co-founder, Tohoku Chapter (2018)", "summary": "Whole Brain Architecture Young Researchers, a study group on brain-inspired AI."},
     {"title": "SW Conference/Event Volunteer Staff", "summary": "KubeCon + CloudNativeCon Japan 2026, SRE NEXT, Open Source Summit Japan, SecHack365"},
     {"title": "Gemini API Hackathon", "summary": "Mentor in collaboration with Google AI Student Ambassadors"}
