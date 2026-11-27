@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Senior Software Engineer, Full Stack – Google Application",
+    "density": "compact",
+    "summary_key": "google_fullstack",
+    "sections_left": [
+      "summary",
+      "skills",
+      "work"
+    ],
+    "sections_right": [
+      "education",
+      "certificates",
+      "awards",
+      "leadership"
+    ]
+  },
+  "basics": {
+    "label": "Software Engineer | Full Stack (C++ / Python / TypeScript)"
+  },
+  "summaries": {
+    "google_fullstack": [
+      "Software engineer with **7+ years** of experience (C++, Python, TypeScript), building camera systems that sense the real world, from embedded devices and backend APIs to web UIs and cloud.",
+      "Full stack since 2023 (Next.js, FastAPI, PostgreSQL); in 2026, an **OpenAPI-driven C++ HTTP API** and web UI for production AI camera software, plus the team's CI/CD (0 → 713 tests)."
+    ]
+  },
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "C++ (primary in 2026)",
+        "Python",
+        "TypeScript / JavaScript",
+        "Bash"
+      ]
+    },
+    {
+      "name": "Web / API",
+      "keywords": [
+        "OpenAPI (code generation)",
+        "REST",
+        "WebSocket",
+        "Crow",
+        "Flask",
+        "FastAPI",
+        "Next.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Systems",
+      "keywords": [
+        "Embedded Linux",
+        "GigE Vision",
+        "GPIO (libgpiod)",
+        "Hexagonal Architecture",
+        "Edge–cloud systems"
+      ]
+    },
+    {
+      "name": "CI/CD & Tools",
+      "keywords": [
+        "GitHub Actions",
+        "CMake/CTest",
+        "pytest",
+        "cppcheck",
+        "Trivy",
+        "ccache",
+        "Claude Code",
+        "GitHub Copilot",
+        "Spec Kit"
+      ]
+    },
+    {
+      "name": "ML / Cloud",
+      "keywords": [
+        "PyTorch",
+        "TensorFlow",
+        "OpenCV",
+        "GCP",
+        "AWS",
+        "Azure",
+        "Docker"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "company": "Sony Semiconductor Solutions",
+      "position": "Software Engineer",
+      "location": "Tokyo",
+      "startDate": "2026-04",
+      "endDate": null,
+      "groups": [
+        {
+          "name": "Full Stack: Production AI Camera Software for Factory Automation",
+          "highlights": [
+            { "text": "Shipped the first product release on schedule as a core developer on a small, mostly early-career team, merging **98 PRs in 7 months (~28% of the team total)** and closing 75 of 83 assigned issues (90%); promoted to a senior-level engineering grade in Jul 2026." },
+            { "text": "Moved the HTTP server from Python (Flask) to **C++ (Crow)** with the OpenAPI spec as the source of truth: a generator builds endpoint scaffolds and **200+ parameter definitions** from the spec, and a weekly CI job checks the implementation against the spec." },
+            { "text": "Added authentication and session management, resource locking, cross-origin protection, and **real-time camera preview over WebSocket**; rebuilt the web UI camera settings in 4 stages to reach parity with the old Python version." },
+            { "text": "Built GigE Vision multi-camera control, on-device AI inference, and a GPIO I/O layer (designed via ADR); found and fixed the cause of dropped short trigger pulses." },
+            { "text": "Reached agreement on **5 of 6 API design proposals** by writing an option comparison and security risk analysis for each open question, then implemented them." }
+          ]
+        },
+        {
+          "name": "CI/CD, Testing & AI-Assisted Development (team owner)",
+          "highlights": [
+            { "text": "Built the team's CI/CD from scratch on **self-hosted GitHub Actions** (static analysis, build, tests, on-device hardware tests, Trivy, secret scanning, SBOM), with per-PR checks live **~4 months ahead of the original deadline**." },
+            { "text": "Grew automated tests **from 0 to 713** (plus 41 E2E scripts) by late Nov while keeping per-PR CI at **~10 minutes**: CI time per test fell ~60% (2.1 s → 0.9 s, Aug–Nov) through ccache build caching and parallel test execution." },
+            { "text": "Set up issue-based branching, PR review, release rules, and ADRs (87% of PRs start from an issue branch); after CI and AI-assisted review were introduced, the team's median PR open-to-merge time went from **11.2 h (May) to 1.8 h (Oct)**." },
+            { "text": "Designed the team's **AI-assisted development process**, now the team standard: Claude Code with GitHub Copilot, spec-driven development (Spec Kit, **80 work items**), 5 reusable Agent Skills, and shared repository instructions; taught it in regular team sessions and to other teams." }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Sony Semiconductor Solutions",
+      "position": "AI Solutions Engineer / Architect",
+      "location": "Tokyo",
+      "startDate": "2023-01",
+      "endDate": "2026-03",
+      "groups": [
+        {
+          "name": "Edge AI Sample Applications",
+          "highlights": [
+            { "text": "Led a **6-engineer team** to build **9 enterprise-grade Edge AI sample apps** (Next.js, FastAPI, PostgreSQL), used in exhibitions, national demos, and enterprise briefings; checked UI color and contrast for accessibility." },
+            { "text": "Released cross-border OSS project **(Raspberry AI Camera)** in collaboration with Lund (Sweden) and Raspberry Pi Foundation." }
+          ]
+        },
+        {
+          "name": "Edge–Cloud AI Deployment",
+          "highlights": [
+            { "text": "Deployed **multi-camera edge–cloud AI systems (10+ cameras per site)** adapting to bandwidth, device compute limits, and environmental constraints." },
+            { "text": "Delivered AI solutions for license plate recognition, digital signage impact measurement, shelf vacancy detection, and in-store traffic heatmaps." }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Sony Semiconductor Solutions",
+      "position": "Edge AI Embedded Engineer",
+      "location": "Tokyo",
+      "startDate": "2020-01",
+      "endDate": "2022-12",
+      "highlights": [
+        { "text": "Built the SDK and first-generation demos for Sony's IMX500 edge AI sensor, used in enterprise evaluations." }
+      ]
+    },
+    {
+      "company": "Sony Semiconductor Solutions",
+      "position": "Computer Vision / ML Engineer",
+      "location": "Tokyo",
+      "startDate": "2019-04",
+      "endDate": "2019-12",
+      "highlights": [
+        { "text": "Built the first internal ML use case for ToF sensors: **46-class sign language recognition at 98% accuracy and 15 FPS**, fusing depth and facial landmarks, from data collection to deployment." }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tohoku University",
+      "area": "Robotics",
+      "studyType": "M.S.",
+      "startDate": "2017",
+      "endDate": "2019",
+      "description": "MEMS sensors, machine learning"
+    },
+    {
+      "institution": "Tohoku University",
+      "area": "Mechanical Engineering",
+      "studyType": "B.S.",
+      "startDate": "2013",
+      "endDate": "2017",
+      "description": "Particle simulation in C++ / OpenGL"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Grand Prize, BIOMD 2015",
+      "summary": "International biomolecular design competition, Harvard University"
+    },
+    {
+      "title": "Third Prize, iCAN'14",
+      "summary": "Global embedded systems competition"
+    },
+    {
+      "title": "SecHack365 (2019)",
+      "summary": "NICT 1-year security hackathon; selected for SXSW"
+    },
+    {
+      "title": "Publications",
+      "summary": "Micromachines (2020), Small (2017)"
+    }
+  ],
+  "leadership": [
+    {
+      "title": "Open Source",
+      "summary": "Ported WireGuard to Apache NuttX as a kernel network driver (personal project; tested on ESP32-S3 and SPRESENSE); presented it at Community Over Code Glasgow 2026 (ASF) and wrote a trip report."
+    },
+    {
+      "title": "Writing",
+      "summary": "7 internal tech blog posts in 2026 (38,000+ views; one on choosing between LLMs passed 10,000); wrote an OSS technical book for Gijutsu-Shoten 20."
+    },
+    {
+      "title": "Community",
+      "summary": "KubeCon + CloudNativeCon Japan 2026 volunteer staff; Gemini API Hackathon mentor with Google AI Student Ambassadors; SRE NEXT and Open Source Summit Japan operations."
+    },
+    {
+      "title": "Learning",
+      "summary": "Liquid AI Hackathon 2026 (local LLMs); completed a Physical AI fundamentals course."
+    }
+  ]
+}
