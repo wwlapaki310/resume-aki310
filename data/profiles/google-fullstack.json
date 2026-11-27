@@ -34,9 +34,8 @@
         {
           "name": "Full Stack: Production AI Camera Software for Factory Automation",
           "highlights": [
-            { "text": "Shipped the first product release on schedule as a core developer of the HTTP API, camera control, and CI/CD; promoted to senior level in Jul 2026." },
+            { "text": "Shipped the first product release on schedule as a core developer of the HTTP API, GigE Vision camera control, and CI/CD; promoted to senior level in Jul 2026." },
             { "text": "Built the **C++ (Crow) HTTP API** from an OpenAPI spec, generating endpoint scaffolds and **200+ parameter definitions**, checked weekly in CI; added auth/sessions and WebSocket preview." },
-            { "text": "Reached agreement on **5 of 6 API design proposals** by writing an option comparison and security risk analysis for each; built GigE Vision multi-camera control and a GPIO I/O layer." },
             { "text": "Built the team's CI/CD from scratch **~4 months ahead of plan**; as the suite scaled to **713 tests**, held per-PR CI at ~10 min (~60% less time per test via ccache and parallel runs)." },
             { "text": "Designed the team's AI-assisted dev process (Claude Code, Spec Kit for **80 work items**, 5 Agent Skills); with it and CI in place, median PR open-to-merge time went **11.2 h → 1.8 h** (May–Oct)." }
           ]
@@ -100,9 +99,10 @@
       ]
     }
   ],
+  "awards": [{"title": "Liquid AI Hackathon", "date": "2026", "summary": "Built PromptGate, a local tool that checks prompts for personal data before they reach cloud LLMs, by fine-tuning a small on-device model."}, {"title": "SecHack365", "date": "2019", "summary": "NICT-sponsored 1-year security hackathon program. Built Fasttext AI to visualize emotional transitions from Twitter posts. Selected for SXSW (Austin) and won an award at the on-site hackathon."}, {"title": "Grand Prize, BIOMD 2015", "summary": "International biomolecular design competition, Harvard University"}, {"title": "Third Prize, iCAN'14", "summary": "Global embedded systems competition – Developed earthquake-responsive bookshelf divider system"}, {"title": "Published Papers", "summary": "Froemel, J., Akita, S., et al. (2020). Micromachines (MDPI). Uchida, T., Akita, S., et al. (2017). Small (Wiley)"}],
   "leadership": [
-    { "title": "Open Source", "summary": "Ported WireGuard to Apache NuttX as a kernel network driver (personal project; tested on ESP32-S3 and SPRESENSE); spoke at Community Over Code Glasgow 2026 (ASF) on an ASF Travel Assistance (TAC) grant, and published a write-up of the talk and the TAC process for future applicants." },
-    { "title": "Writing", "summary": "Wrote 7 company tech blog posts in 2026 to share practices across teams (38,000+ views; an LLM selection guide passed 10,000), and an OSS book for the Gijutsu-Shoten 20 tech book fair." },
+    { "title": "Speaker", "summary": "\"WireGuard for Apache NuttX\", Community Over Code Glasgow 2026 (ASF), NuttX track. Ported WireGuard to NuttX as a kernel network driver (personal OSS; verified on ESP32-S3 and SPRESENSE). Attended on an ASF Travel Assistance grant and published a guide for future applicants." },
+    { "title": "Writing", "summary": "7 posts on the company tech blog (Apr–Sep 2026; 38,000+ views); the most-read, a guide to choosing LLMs by task, passed 10,000. Wrote an OSS tech book for the Gijutsu-Shoten 20 book fair." },
     { "title": "Founding Member", "summary": "Whole Brain Architecture Young Researchers (Tohoku Chapter, 2018)" },
     { "title": "SW Conference/Event Operations", "summary": "KubeCon + CloudNativeCon Japan 2026, SRE NEXT, Open Source Summit Japan, SecHack365" },
     { "title": "Gemini API Hackathon", "summary": "Mentor in collaboration with Google AI Student Ambassadors" },
