@@ -12,7 +12,7 @@
   "summaries": {
     "google_fullstack": [
       "Software engineer with **7+ years** of experience (C++, Python, TypeScript), building camera systems that sense the real world, from embedded devices and backend APIs to web UIs and cloud.",
-      "Full stack since 2023 (Next.js, FastAPI, PostgreSQL); in 2026, an **OpenAPI-driven C++ HTTP API** and web UI for production AI camera software, plus the team's CI/CD (0 → 713 tests)."
+      "Full stack since 2023 (Next.js, FastAPI, PostgreSQL); in 2026, an **OpenAPI-driven C++ HTTP API** and web UI for production AI camera software, plus the team's CI/CD and AI-assisted workflow."
     ]
   },
   "skills": [
@@ -34,10 +34,10 @@
         {
           "name": "Full Stack: Production AI Camera Software for Factory Automation",
           "highlights": [
-            { "text": "Shipped the first product release on schedule, merging **98 PRs in 7 months (~28% of team total)** and closing 90% of assigned issues; promoted to senior level in Jul 2026." },
+            { "text": "Shipped the first product release on schedule as a core developer of the HTTP API, camera control, and CI/CD; promoted to senior level in Jul 2026." },
             { "text": "Built the **C++ (Crow) HTTP API** from an OpenAPI spec, generating endpoint scaffolds and **200+ parameter definitions**, checked weekly in CI; added auth/sessions and WebSocket preview." },
             { "text": "Reached agreement on **5 of 6 API design proposals** by writing an option comparison and security risk analysis for each; built GigE Vision multi-camera control and a GPIO I/O layer." },
-            { "text": "Built the team's CI/CD from scratch **~4 months ahead of plan**; grew tests **0 → 713** while holding per-PR CI at ~10 min (~60% less CI time per test via ccache and parallel runs)." },
+            { "text": "Built the team's CI/CD from scratch **~4 months ahead of plan**; as the suite scaled to **713 tests**, held per-PR CI at ~10 min (~60% less time per test via ccache and parallel runs)." },
             { "text": "Designed the team's AI-assisted dev process (Claude Code, Spec Kit for **80 work items**, 5 Agent Skills); with it and CI in place, median PR open-to-merge time went **11.2 h → 1.8 h** (May–Oct)." }
           ]
         }
