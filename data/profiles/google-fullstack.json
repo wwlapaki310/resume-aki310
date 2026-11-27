@@ -101,11 +101,12 @@
   ],
   "awards": [{"title": "Liquid AI Hackathon", "date": "2026", "summary": "Built PromptGate, a local tool that checks prompts for personal data before they reach cloud LLMs, by fine-tuning a small on-device model."}, {"title": "SecHack365", "date": "2019", "summary": "NICT-sponsored 1-year security hackathon program. Built Fasttext AI to visualize emotional transitions from Twitter posts. Selected for SXSW (Austin) and won an award at the on-site hackathon."}, {"title": "Grand Prize, BIOMD 2015", "summary": "International biomolecular design competition, Harvard University"}, {"title": "Third Prize, iCAN'14", "summary": "Global embedded systems competition – Developed earthquake-responsive bookshelf divider system"}, {"title": "Published Papers", "summary": "Froemel, J., Akita, S., et al. (2020). Micromachines (MDPI). Uchida, T., Akita, S., et al. (2017). Small (Wiley)"}],
   "leadership": [
-    { "title": "Speaker", "summary": "\"WireGuard for Apache NuttX\", Community Over Code Glasgow 2026 (ASF), NuttX track. Ported WireGuard to NuttX as a kernel network driver (personal OSS; verified on ESP32-S3 and SPRESENSE). Attended on an ASF Travel Assistance grant and published a guide for future applicants." },
-    { "title": "Writing", "summary": "7 posts on the company tech blog (Apr–Sep 2026; 38,000+ views); the most-read, a guide to choosing LLMs by task, passed 10,000. Wrote an OSS tech book for the Gijutsu-Shoten 20 book fair." },
-    { "title": "Founding Member", "summary": "Whole Brain Architecture Young Researchers (Tohoku Chapter, 2018)" },
-    { "title": "SW Conference/Event Operations", "summary": "KubeCon + CloudNativeCon Japan 2026, SRE NEXT, Open Source Summit Japan, SecHack365" },
-    { "title": "Gemini API Hackathon", "summary": "Mentor in collaboration with Google AI Student Ambassadors" },
-    { "title": "Learning", "summary": "Completed a Physical AI fundamentals course (2026)." }
+    {"title": "Open Source", "summary": "Apache NuttX contributor: PR merged from the NuttX hackathon at Community Over Code (DOOM on NuttX). Porting WireGuard to NuttX as a kernel network driver (verified on ESP32-S3 and SPRESENSE; upstreaming in progress)."},
+    {"title": "Speaker", "summary": "\"WireGuard for Apache NuttX\", Community Over Code Glasgow 2026 (ASF), on an ASF Travel Assistance grant; published a guide for future grant applicants."},
+    {"title": "Writing", "summary": "Self-published a guide to the 184 open-source organizations in GSoC 2026 (Gijutsu-Shoten 20)."},
+    {"title": "Founding Member", "summary": "Whole Brain Architecture Young Researchers (Tohoku Chapter, 2018)"},
+    {"title": "SW Conference/Event Operations", "summary": "KubeCon + CloudNativeCon Japan 2026, SRE NEXT, Open Source Summit Japan, SecHack365"},
+    {"title": "Gemini API Hackathon", "summary": "Mentor in collaboration with Google AI Student Ambassadors"},
+    {"title": "Learning", "summary": "Completed a Physical AI fundamentals course (2026)."}
   ]
 }
