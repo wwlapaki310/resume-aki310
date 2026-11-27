@@ -100,7 +100,7 @@
     }
   ],
   "leadership": [
-    { "title": "Open Source", "summary": "Ported WireGuard to Apache NuttX as a kernel network driver (personal project; tested on ESP32-S3 and SPRESENSE); presented it at Community Over Code Glasgow 2026 (ASF) and wrote a trip report." },
+    { "title": "Open Source", "summary": "Ported WireGuard to Apache NuttX as a kernel network driver (personal project; tested on ESP32-S3 and SPRESENSE); spoke at Community Over Code Glasgow 2026 (ASF) on an ASF Travel Assistance (TAC) grant, and published a write-up of the talk and the TAC process for future applicants." },
     { "title": "Writing", "summary": "7 internal tech blog posts in 2026 (38,000+ views; one on choosing between LLMs passed 10,000); wrote an OSS technical book for Gijutsu-Shoten 20." },
     { "title": "Founding Member", "summary": "Whole Brain Architecture Young Researchers (Tohoku Chapter, 2018)" },
     { "title": "SW Conference/Event Operations", "summary": "KubeCon + CloudNativeCon Japan 2026, SRE NEXT, Open Source Summit Japan, SecHack365" },
