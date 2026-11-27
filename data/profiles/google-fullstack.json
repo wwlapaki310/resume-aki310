@@ -52,7 +52,7 @@
         {
           "name": "Edge AI Sample Applications",
           "highlights": [
-            { "text": "Led a **6-engineer team** to develop **9 enterprise-grade Edge AI sample apps** (Next.js, FastAPI, PostgreSQL; accessible-contrast UI), adopted in exhibitions, national demos, and enterprise briefings." },
+            { "text": "Led a **6-engineer team** to develop **9 enterprise-grade Edge AI sample apps** (Next.js, FastAPI, PostgreSQL; accessible UI), adopted in exhibitions, national demos, and enterprise briefings." },
             { "text": "Released cross-border OSS project **(Raspberry AI Camera)** in collaboration with Lund (Sweden) and Raspberry Pi Foundation." },
             { "text": "Improved enterprise system integration reliability via REST API-based edge-cloud sample apps with Midokura (Spain)." }
           ]
@@ -99,11 +99,11 @@
       ]
     }
   ],
-  "awards": [{"title": "Liquid AI Hackathon", "date": "2026", "summary": "Fine-tuned a small on-device model to flag personal data in prompts before they reach cloud LLMs."}, {"title": "Excellence Award, SPAJAM", "date": "2024", "summary": "Smartphone app hackathon; preliminary-round award, advanced to the national final. Built a React Native (TypeScript) app in a team of 3."}, {"title": "SecHack365", "date": "2019", "summary": "NICT-sponsored 1-year security hackathon program. Built Fasttext AI to visualize emotional transitions from Twitter posts. Selected for SXSW (Austin) and won an award at the on-site hackathon."}, {"title": "Grand Prize, BIOMD 2015", "summary": "International biomolecular design competition, Harvard University"}, {"title": "Third Prize, iCAN'14", "summary": "Global embedded systems competition – Developed earthquake-responsive bookshelf divider system"}, {"title": "Published Papers", "summary": "Froemel, J., Akita, S., et al. (2020). Micromachines (MDPI). Uchida, T., Akita, S., et al. (2017). Small (Wiley)"}],
+  "awards": [{"title": "Liquid AI Hackathon", "date": "2026", "summary": "Fine-tuned a small on-device model to catch personal data in prompts sent to cloud LLMs."}, {"title": "Excellence Award, SPAJAM", "date": "2024", "summary": "Smartphone app hackathon; preliminary-round award, advanced to the national final. Built a React Native (TypeScript) app in a team of 3."}, {"title": "SecHack365", "date": "2019", "summary": "NICT-sponsored 1-year security hackathon program. Built Fasttext AI to visualize emotional transitions from Twitter posts. Selected for SXSW (Austin) and won an award at the on-site hackathon."}, {"title": "Grand Prize, BIOMD 2015", "summary": "International biomolecular design competition, Harvard University"}, {"title": "Third Prize, iCAN'14", "summary": "Global embedded systems competition – Developed earthquake-responsive bookshelf divider system"}, {"title": "Published Papers", "summary": "Froemel, J., Akita, S., et al. (2020). Micromachines (MDPI). Uchida, T., Akita, S., et al. (2017). Small (Wiley)"}],
   "leadership": [
-    {"title": "Open Source", "summary": "Apache NuttX: got DOOM running at ~20 fps on Sony SPRESENSE at the Community Over Code hackathon (merged upstream). Ported WireGuard VPN as a kernel driver (ESP32-S3, SPRESENSE), fixing a ChaCha20-Poly1305 nonce mismatch with RFC 8439."},
+    {"title": "Open Source", "summary": "Apache NuttX: got DOOM running at ~20 fps on Sony SPRESENSE at the Community Over Code hackathon (merged upstream). Ported WireGuard as a kernel driver (ESP32-S3, SPRESENSE), fixing a ChaCha20-Poly1305 nonce bug (RFC 8439)."},
     {"title": "Speaker", "summary": "First international talk: \"WireGuard for Apache NuttX\", Community Over Code Glasgow 2026 (ASF). Attended on an ASF travel grant; wrote a how-to for future applicants."},
-    {"title": "Writing", "summary": "Free Japanese guide to all 184 GSoC 2026 open-source orgs (Gijutsu-Shoten 20; 80+ downloads)."},
+    {"title": "Writing", "summary": "Free Japanese guide to all 184 GSoC 2026 OSS organizations (Gijutsu-Shoten 20; 80+ downloads)."},
     {"title": "Founding Member", "summary": "Whole Brain Architecture Young Researchers (Tohoku Chapter, 2018)"},
     {"title": "SW Conference/Event Operations", "summary": "KubeCon + CloudNativeCon Japan 2026, SRE NEXT, Open Source Summit Japan, SecHack365"},
     {"title": "Gemini API Hackathon", "summary": "Mentor in collaboration with Google AI Student Ambassadors"}
