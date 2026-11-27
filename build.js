@@ -124,7 +124,7 @@ if (withPdf) {
     await page.pdf({
       path:            pdfOut,
       format:          'A4',
-      margin:          { top: '5mm', bottom: '5mm', left: '8mm', right: '8mm' },
+      margin:          { top: '4mm', bottom: '4mm', left: '8mm', right: '8mm' },
       printBackground: false,
     });
     await browser.close();
