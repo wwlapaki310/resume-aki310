@@ -131,7 +131,7 @@
                     <div class="skill-category"><strong>Languages:</strong> C++ (primary in 2026), Python, TypeScript / JavaScript, Bash</div>
                     <div class="skill-category"><strong>Web / API:</strong> OpenAPI (code generation), REST, WebSocket, Crow, Flask, FastAPI, Next.js, PostgreSQL</div>
                     <div class="skill-category"><strong>Systems:</strong> Embedded Linux, GigE Vision, GPIO (libgpiod), Hexagonal Architecture, Edge–cloud systems</div>
-                    <div class="skill-category"><strong>CI/CD &amp; Tools:</strong> GitHub Actions, CMake/CTest, pytest, cppcheck, Trivy, ccache, Claude Code, GitHub Copilot, Spec Kit</div>
+                    <div class="skill-category"><strong>CI/CD &amp; Tools:</strong> GitHub Actions, CMake/CTest, pytest, cppcheck, Trivy, ccache, Claude Code, Copilot</div>
                     <div class="skill-category"><strong>ML / Cloud:</strong> PyTorch, TensorFlow, OpenCV, GCP, AWS, Azure, Docker</div>
                 </div>
             </section>
@@ -146,9 +146,7 @@
                     <span class="job-period">Apr 2026 – Present</span>
                 </div>
                 <p class="job-group">Full Stack: Production AI Camera Software for Factory Automation</p>
-                <ul><li>Shipped the first product release on schedule as a core developer on a small, mostly early-career team, merging <strong>98 PRs in 7 months (~28% of the team total)</strong> and closing 75 of 83 assigned issues (90%); promoted to a senior-level engineering grade in Jul 2026.</li><li>Moved the HTTP server from Python (Flask) to <strong>C++ (Crow)</strong> with the OpenAPI spec as the source of truth: a generator builds endpoint scaffolds and <strong>200+ parameter definitions</strong> from the spec, and a weekly CI job checks the implementation against the spec.</li><li>Added authentication and session management, resource locking, cross-origin protection, and <strong>real-time camera preview over WebSocket</strong>; rebuilt the web UI camera settings in 4 stages to reach parity with the old Python version.</li><li>Built GigE Vision multi-camera control, on-device AI inference, and a GPIO I/O layer (designed via ADR); found and fixed the cause of dropped short trigger pulses.</li><li>Reached agreement on <strong>5 of 6 API design proposals</strong> by writing an option comparison and security risk analysis for each open question, then implemented them.</li></ul>
-                <p class="job-group">CI/CD, Testing &amp; AI-Assisted Development (team owner)</p>
-                <ul><li>Built the team's CI/CD from scratch on <strong>self-hosted GitHub Actions</strong> (static analysis, build, tests, on-device hardware tests, Trivy, secret scanning, SBOM), with per-PR checks live <strong>~4 months ahead of the original deadline</strong>.</li><li>Grew automated tests <strong>from 0 to 713</strong> (plus 41 E2E scripts) by late Nov while keeping per-PR CI at <strong>~10 minutes</strong>: CI time per test fell ~60% (2.1 s → 0.9 s, Aug–Nov) through ccache build caching and parallel test execution.</li><li>Set up issue-based branching, PR review, release rules, and ADRs (87% of PRs start from an issue branch); after CI and AI-assisted review were introduced, the team's median PR open-to-merge time went from <strong>11.2 h (May) to 1.8 h (Oct)</strong>.</li><li>Designed the team's <strong>AI-assisted development process</strong>, now the team standard: Claude Code with GitHub Copilot, spec-driven development (Spec Kit, <strong>80 work items</strong>), 5 reusable Agent Skills, and shared repository instructions; taught it in regular team sessions and to other teams.</li></ul>
+                <ul><li>Shipped the first product release on schedule, merging <strong>98 PRs in 7 months (~28% of team total)</strong> and closing 90% of assigned issues; promoted to senior level in Jul 2026.</li><li>Built the <strong>C++ (Crow) HTTP API</strong> from an OpenAPI spec, generating endpoint scaffolds and <strong>200+ parameter definitions</strong>, checked weekly in CI; added auth/sessions and WebSocket preview.</li><li>Reached agreement on <strong>5 of 6 API design proposals</strong> by writing an option comparison and security risk analysis for each; built GigE Vision multi-camera control and a GPIO I/O layer.</li><li>Built the team's CI/CD from scratch <strong>~4 months ahead of plan</strong>; grew tests <strong>0 → 713</strong> while holding per-PR CI at ~10 min (~60% less CI time per test via ccache and parallel runs).</li><li>Designed the team's AI-assisted dev process (Claude Code, Spec Kit for <strong>80 work items</strong>, 5 Agent Skills); after it and CI arrived, median PR open-to-merge time went <strong>11.2 h → 1.8 h</strong> (May–Oct).</li></ul>
                 <div class="job-header" style="margin-top:10px;">
                     <div>
                         <span class="job-title">AI Solutions Engineer / Architect</span>
@@ -157,9 +155,11 @@
                     <span class="job-period">Jan 2023 – Mar 2026</span>
                 </div>
                 <p class="job-group">Edge AI Sample Applications</p>
-                <ul><li>Led a <strong>6-engineer team</strong> to build <strong>9 enterprise-grade Edge AI sample apps</strong> (Next.js, FastAPI, PostgreSQL), used in exhibitions, national demos, and enterprise briefings; checked UI color and contrast for accessibility.</li><li>Released cross-border OSS project <strong>(Raspberry AI Camera)</strong> in collaboration with Lund (Sweden) and Raspberry Pi Foundation.</li></ul>
+                <ul><li>Led a <strong>6-engineer team</strong> to develop <strong>9 enterprise-grade Edge AI sample apps</strong> (Next.js, FastAPI, PostgreSQL), adopted in exhibitions, national demos, and enterprise briefings; checked UI color and contrast for accessibility.</li><li>Released cross-border OSS project <strong>(Raspberry AI Camera)</strong> in collaboration with Lund (Sweden) and Raspberry Pi Foundation.</li><li>Improved enterprise system integration reliability via REST API-based edge-cloud sample apps with Midokura (Spain).</li></ul>
                 <p class="job-group">Edge–Cloud AI Deployment</p>
-                <ul><li>Deployed <strong>multi-camera edge–cloud AI systems (10+ cameras per site)</strong> adapting to bandwidth, device compute limits, and environmental constraints.</li><li>Delivered AI solutions for license plate recognition, digital signage impact measurement, shelf vacancy detection, and in-store traffic heatmaps.</li></ul>
+                <ul><li>Led software implementation of distributed AI systems, coordinating <strong>5 engineers and 5 cross-functional members</strong> from architecture decisions to client-facing delivery.</li><li>Deployed <strong>multi-camera edge–cloud AI systems (10+ cameras per site)</strong> adapting to bandwidth, device compute limits, and environmental constraints.</li><li>Delivered AI solutions: vehicle license plate recognition, digital signage impact measurement, shelf vacancy detection, and in-store traffic heatmap visualization.</li><li>Enabled enterprise AI engagements across <strong>8+ major clients</strong> (logistics, retail, mobility).</li></ul>
+                <p class="job-group">Generative AI &amp; Engineering Productivity</p>
+                <ul><li>Led development of internal <strong>generative AI MCP server</strong> and agentic developer workflows, guiding prototypes, demos, architecture decisions, and a 5-engineer OSS release.</li><li><strong>Reduced API migration workload by 80%</strong> (V1->V2) using LLM-assisted automation scripts and reusable tool-use workflows.</li></ul>
                 <div class="job-header" style="margin-top:10px;">
                     <div>
                         <span class="job-title">Edge AI Embedded Engineer</span>
@@ -167,7 +167,7 @@
                     </div>
                     <span class="job-period">Jan 2020 – Dec 2022</span>
                 </div>
-                <ul><li>Built the SDK and first-generation demos for Sony's IMX500 edge AI sensor, used in enterprise evaluations.</li></ul>
+                <ul><li>Developed SDK and first-generation Edge AI demos for Sony's IMX500, supporting enterprise evaluation and adoption.</li><li>Served as technical lead for <strong>2 exhibition implementations</strong>, overseeing system deployment, live operation, and on-site client briefings.</li><li>Designed and operated full-stack on-premise camera systems (circuit reviews, SoC research, hardware validation), enabling real-world deployment planning.</li></ul>
                 <div class="job-header" style="margin-top:10px;">
                     <div>
                         <span class="job-title">Computer Vision / ML Engineer</span>
@@ -175,7 +175,7 @@
                     </div>
                     <span class="job-period">Apr 2019 – Dec 2019</span>
                 </div>
-                <ul><li>Built the first internal ML use case for ToF sensors: <strong>46-class sign language recognition at 98% accuracy and 15 FPS</strong>, fusing depth and facial landmarks, from data collection to deployment.</li></ul>
+                <ul><li><strong>Pioneered internal ToF ML use case</strong>, independently building <strong>46-class sign language recognition system (98% accuracy, 15 FPS)</strong>; designed depth + facial landmark fusion pipeline from data collection to deployment.</li><li><strong>Led ML development</strong> for ToF + RGB 3D pose estimation system showcased at CES.</li></ul>
             </section>
 
         </div>
@@ -188,12 +188,12 @@
                 <div class="education-item">
                     <div class="degree">M.S. in Robotics</div>
                     <div class="institution">Tohoku University, <span class="date">2017–2019</span></div>
-                    <p style="margin-top:4px;font-size:9.5pt;">MEMS sensors, machine learning</p>
+                    <p style="margin-top:4px;font-size:9.5pt;">MEMS sensors, semiconductor processes, data utilization, machine learning</p>
                 </div>
                 <div class="education-item">
                     <div class="degree">B.S. in Mechanical Engineering</div>
                     <div class="institution">Tohoku University, <span class="date">2013–2017</span></div>
-                    <p style="margin-top:4px;font-size:9.5pt;">Particle simulation in C++ / OpenGL</p>
+                    <p style="margin-top:4px;font-size:9.5pt;">Robot contests, Programming work (particle simulation with C++ &amp; OpenGL), Aerospace/Genetic/Control engineering</p>
                 </div>
             </section>
 
@@ -219,20 +219,24 @@
             <section class="section">
                 <h2>Awards &amp; Publications</h2>
                 <div class="award-item">
+                    <strong>Liquid AI Hackathon (2026)</strong><br>
+                    Fine-tuned LFM2-350M-PII-Extract-JP for local PII detection (OpenPII 1.5M + NER Wikipedia + self-built dataset); built PromptGate, a local pre-flight prompt inspector for cloud-LLM data-leak prevention. Raised detection accuracy from single digits to ~80%.
+                </div>
+                <div class="award-item">
+                    <strong>SecHack365 (2019)</strong><br>
+                    NICT-sponsored 1-year security hackathon program. Built Fasttext AI to visualize emotional transitions from Twitter posts. Selected for SXSW (Austin) and won an award at the on-site hackathon.
+                </div>
+                <div class="award-item">
                     <strong>Grand Prize, BIOMD 2015</strong><br>
                     International biomolecular design competition, Harvard University
                 </div>
                 <div class="award-item">
                     <strong>Third Prize, iCAN&#x27;14</strong><br>
-                    Global embedded systems competition
+                    Global embedded systems competition – Developed earthquake-responsive bookshelf divider system
                 </div>
                 <div class="award-item">
-                    <strong>SecHack365 (2019)</strong><br>
-                    NICT 1-year security hackathon; selected for SXSW
-                </div>
-                <div class="award-item">
-                    <strong>Publications</strong><br>
-                    Micromachines (2020), Small (2017)
+                    <strong>Published Papers</strong><br>
+                    Froemel, J., Akita, S., et al. (2020). Micromachines (MDPI). Uchida, T., Akita, S., et al. (2017). Small (Wiley)
                 </div>
             </section>
 
@@ -247,12 +251,20 @@
                     7 internal tech blog posts in 2026 (38,000+ views; one on choosing between LLMs passed 10,000); wrote an OSS technical book for Gijutsu-Shoten 20.
                 </div>
                 <div class="award-item">
-                    <strong>Community</strong><br>
-                    KubeCon + CloudNativeCon Japan 2026 volunteer staff; Gemini API Hackathon mentor with Google AI Student Ambassadors; SRE NEXT and Open Source Summit Japan operations.
+                    <strong>Founding Member</strong><br>
+                    Whole Brain Architecture Young Researchers (Tohoku Chapter, 2018)
+                </div>
+                <div class="award-item">
+                    <strong>SW Conference/Event Operations</strong><br>
+                    KubeCon + CloudNativeCon Japan 2026, SRE NEXT, Open Source Summit Japan, SecHack365
+                </div>
+                <div class="award-item">
+                    <strong>Gemini API Hackathon</strong><br>
+                    Mentor in collaboration with Google AI Student Ambassadors
                 </div>
                 <div class="award-item">
                     <strong>Learning</strong><br>
-                    Liquid AI Hackathon 2026 (local LLMs); completed a Physical AI fundamentals course.
+                    Completed a Physical AI fundamentals course (2026).
                 </div>
             </section>
 
