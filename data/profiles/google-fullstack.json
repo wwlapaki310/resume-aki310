@@ -36,9 +36,9 @@
         {
           "name": "Full Stack: Production AI Camera Software for Factory Automation",
           "highlights": [
-            { "text": "**Building a new product from scratch** as a core developer across the API server, device software, and CI/CD; promoted to senior level in Jul 2026." },
+            { "text": "**Building a new product from scratch** as a core developer across the API server, edge device software, and CI/CD; promoted to senior level in Jul 2026." },
             { "text": "Designed the **C++ (Crow) API server from an OpenAPI spec**, generating endpoint scaffolds and 200+ parameter definitions checked weekly in CI; built auth/sessions and WebSocket streaming." },
-            { "text": "Brought up the **device software end to end**: slimmed Linux image, kiosk UI at boot, GenICam camera process, circuit-verified GPIO, TCP/IP messaging, on-device AI tests." },
+            { "text": "Brought up the **multi-camera edge device end to end**: slimmed Linux image, kiosk UI at boot, GenICam camera process, circuit-verified GPIO, TCP/IP messaging, on-device AI tests." },
             { "text": "Built the team's CI/CD (tests, SAST, SBOM) from scratch **~4 months ahead of plan**; as tests grew to 713, **held per-PR CI at ~10 min** (~60% less time per test via ccache and parallel runs)." },
             { "text": "Designed the team's AI-assisted dev process (Claude Code, Spec Kit for 80 work items, 5 Agent Skills); with it and CI in place, median PR open-to-merge time went **11.2 h → 1.8 h** (May–Oct)." }
           ]
